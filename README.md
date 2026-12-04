@@ -65,3 +65,13 @@ $html->setPoweredBy('HTML email', 'https://example.com', 'Powered by');
 $mail = new Mail('syone7@gmail.com', 'Simple html template', $html);
 $mail->send();
 ```
+
+## Tests
+
+```bash
+composer test
+```
+
+The `test` script enables the coverage driver itself (`XDEBUG_MODE=coverage`),
+so nothing has to be exported first, and `--coverage-filter src` keeps the report
+on this package.
