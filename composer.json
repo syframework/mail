@@ -4,7 +4,7 @@
 	"type": "library",
 	"require": {
 		"php": ">=5.6.0",
-		"phpmailer/phpmailer": "^6.1",
+		"phpmailer/phpmailer": "^7.4",
 		"sy/webcomponent": "^2"
 	},
 	"license": "MIT",
