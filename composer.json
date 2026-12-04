@@ -7,6 +7,9 @@
 		"phpmailer/phpmailer": "^7.4",
 		"sy/webcomponent": "^2"
 	},
+	"require-dev": {
+		"phpunit/phpunit": "^13"
+	},
 	"license": "MIT",
 	"authors": [
 		{
@@ -18,5 +21,13 @@
 		"psr-4": {
 			"Sy\\": "src/"
 		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"Sy\\Test\\": "tests/"
+		}
+	},
+	"scripts": {
+		"test": "XDEBUG_MODE=coverage phpunit --coverage-text --coverage-filter src tests"
 	}
 }
